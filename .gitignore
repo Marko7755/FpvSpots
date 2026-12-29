@@ -1,0 +1,11 @@
+# PhpStorm
+/.idea/
+
+# Backend environment
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
+
+# PHPUnit
+/backend/.phpunit.cache/
+/backend/.phpunit.result.cache
